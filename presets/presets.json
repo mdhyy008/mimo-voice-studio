@@ -1,0 +1,178 @@
+[
+  {
+    "id": "warm_sun",
+    "name": "暖阳",
+    "kind": "preset",
+    "sampleFile": "warm_sun.wav",
+    "designPrompt": "温柔治愈的年轻女声，音色柔和清亮，语速舒缓，气息温暖亲切，像深夜电台里说晚安的邻家姐姐。",
+    "presetVoiceId": "",
+    "language": "zh",
+    "created": "2026-12-14T00:00:00",
+    "style": "治愈女声"
+  },
+  {
+    "id": "night_radio",
+    "name": "夜航",
+    "kind": "preset",
+    "sampleFile": "night_radio.wav",
+    "designPrompt": "低沉磁性的中年男声，嗓音醇厚、带着细微的颗粒感，语速从容不迫，像午夜电台DJ在耳边低声讲述。",
+    "presetVoiceId": "",
+    "language": "zh",
+    "created": "2026-12-14T00:00:00",
+    "style": "磁性男声"
+  },
+  {
+    "id": "lime",
+    "name": "青柠",
+    "kind": "preset",
+    "sampleFile": "lime.wav",
+    "designPrompt": "活泼元气的少女音，声音清亮跳脱，语速轻快，带着满满的笑意与活力，像清晨的阳光一样明亮。",
+    "presetVoiceId": "",
+    "language": "zh",
+    "created": "2026-12-14T00:00:00",
+    "style": "元气少女"
+  },
+  {
+    "id": "elder",
+    "name": "长者",
+    "kind": "preset",
+    "sampleFile": "elder.wav",
+    "designPrompt": "年迈的老先生，说带北方口音的普通话，语速缓慢沉稳，嗓音略带沙哑与沧桑感，像饱经风霜的老爷爷。",
+    "presetVoiceId": "",
+    "language": "zh",
+    "created": "2026-12-14T00:00:00",
+    "style": "沧桑老者"
+  },
+  {
+    "id": "spring",
+    "name": "清泉",
+    "kind": "preset",
+    "sampleFile": "spring.wav",
+    "designPrompt": "清亮干净的少年音，音色通透温润，语速平稳自然，像山间清泉一样清澈见底。",
+    "presetVoiceId": "",
+    "language": "zh",
+    "created": "2026-12-14T00:00:00",
+    "style": "清亮少年"
+  },
+  {
+    "id": "bingtang",
+    "name": "冰糖",
+    "kind": "preset",
+    "sampleFile": "bingtang.wav",
+    "designPrompt": "",
+    "presetVoiceId": "冰糖",
+    "language": "zh",
+    "created": "2026-12-14T00:00:00",
+    "style": "甜美女声"
+  },
+  {
+    "id": "moli",
+    "name": "茉莉",
+    "kind": "preset",
+    "sampleFile": "moli.wav",
+    "designPrompt": "",
+    "presetVoiceId": "茉莉",
+    "language": "zh",
+    "created": "2026-12-14T00:00:00",
+    "style": "温柔女声"
+  },
+  {
+    "id": "soda",
+    "name": "苏打",
+    "kind": "preset",
+    "sampleFile": "soda.wav",
+    "designPrompt": "",
+    "presetVoiceId": "苏打",
+    "language": "zh",
+    "created": "2026-12-14T00:00:00",
+    "style": "清爽男声"
+  },
+  {
+    "id": "baihua",
+    "name": "白桦",
+    "kind": "preset",
+    "sampleFile": "baihua.wav",
+    "designPrompt": "",
+    "presetVoiceId": "白桦",
+    "language": "zh",
+    "created": "2026-12-14T00:00:00",
+    "style": "醇厚男声"
+  },
+  {
+    "id": "qingyin",
+    "name": "清音",
+    "style": "新闻播音",
+    "kind": "preset",
+    "sampleFile": "qingyin.wav",
+    "designPrompt": "端庄清晰的新闻女主播，字正腔圆、吐字干净利落，语速标准、语气庄重客观，像晚间新闻直播。",
+    "presetVoiceId": "",
+    "language": "zh",
+    "created": "2026-12-14T00:00:00"
+  },
+  {
+    "id": "kengqiang",
+    "name": "铿锵",
+    "style": "时政播音",
+    "kind": "preset",
+    "sampleFile": "kengqiang.wav",
+    "designPrompt": "浑厚庄重的新闻男主播，嗓音沉稳有力，吐字清晰有分量，语速平稳，带有强烈的权威感。",
+    "presetVoiceId": "",
+    "language": "zh",
+    "created": "2026-12-14T00:00:00"
+  },
+  {
+    "id": "yuanshan",
+    "name": "远山",
+    "style": "纪录片解说",
+    "kind": "preset",
+    "sampleFile": "yuanshan.wav",
+    "designPrompt": "低沉内敛的纪录片解说男声，嗓音厚实、气息绵长，语速舒缓，像在娓娓讲述一段久远的历史。",
+    "presetVoiceId": "",
+    "language": "zh",
+    "created": "2026-12-14T00:00:00"
+  },
+  {
+    "id": "hongliang",
+    "name": "洪亮",
+    "style": "广告配音",
+    "kind": "preset",
+    "sampleFile": "hongliang.wav",
+    "designPrompt": "磁性有力的广告配音男声，音色明亮开阔，节奏感强、富有号召力，尾音上扬充满感染力。",
+    "presetVoiceId": "",
+    "language": "zh",
+    "created": "2026-12-14T00:00:00"
+  },
+  {
+    "id": "shuoshu",
+    "name": "说书",
+    "style": "有声书",
+    "kind": "preset",
+    "sampleFile": "shuoshu.wav",
+    "designPrompt": "娓娓道来的有声书男声，语气亲切自然，节奏从容，带一点评书般的韵味，引人入胜。",
+    "presetVoiceId": "",
+    "language": "zh",
+    "created": "2026-12-14T00:00:00"
+  },
+  {
+    "id": "tongban",
+    "name": "童伴",
+    "style": "少儿故事",
+    "kind": "preset",
+    "sampleFile": "tongban.wav",
+    "designPrompt": "亲切温柔的少儿故事阿姨声，音色明亮甜美，语气活泼有起伏，充满耐心与童趣。",
+    "presetVoiceId": "",
+    "language": "zh",
+    "created": "2026-12-14T00:00:00"
+  },
+  {
+    "id": "saichang",
+    "name": "赛场",
+    "style": "体育解说",
+    "kind": "preset",
+    "sampleFile": "saichang.wav",
+    "designPrompt": "激情澎湃的体育解说男声，语速快、音调起伏大，情绪高涨，充满现场感和爆发力。",
+    "presetVoiceId": "",
+    "language": "zh",
+    "created": "2026-12-14T00:00:00"
+  }
+]
